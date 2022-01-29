@@ -10,3 +10,4 @@
 8. Adding villager trades for some of the fishing and crop related items
 9. Remove the fletcher stick trade
 10. Cooked variants of all the fishing items
+11. Update lang
