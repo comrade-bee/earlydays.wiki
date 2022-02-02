@@ -40,7 +40,14 @@ _Large mounds spawn in dark forests and mushroom islands. Can be used for farmin
 - Spore Beast
 _Fleshy thing that spawns infectious clouds when approached._
 
-**Diseases**
+**Diseases (CAN BE DISABLED)** 
+- Infection 
+_Random chance after injury; Random chance to develop into a more severe form if not treated._
+- Spore Infection
+_Caused by spore producers; Similar to standard infections_
+- Bed Aches
+_Caused by poor quality bedding; Gives slowness and mining fatigue for a short period_
+
 
 **Medicine**
 
