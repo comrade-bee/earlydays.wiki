@@ -1,5 +1,7 @@
 **ALPHA 0.2.0***
 
+1. REMOVE VARIOUS THINGS (mycelium things, etc.)
+
 1. Fix jsons (loot tables, crafting recipes, etc.)
 2. Finish refactoring general code
 3. Fix/clean the loot table modifier class
@@ -10,4 +12,3 @@
 8. Adding villager trades for some of the fishing and crop related items
 9. Remove the fletcher stick trade
 10. Cooked variants of all the fishing items
-11. Update lang (COMPLETE)
