@@ -1,16 +1,10 @@
 **Plants Crops And Fungi**
-- Honeysuckle
-_Grows on oak logs, has a maximum height of 2-3 blocks, and drops an edible flower that can be used in medicine._
-- Woodshroom
-_Two block tall dark mushroom found rarely in dark forests and mushroom islands. Drops sticks and a cap that can be crafted into planks._
-- Honeyshroom
-_Rare spawn in mushroom islands that drops honeyshroom slices.__
-- Lunar Lantern
-_Large, rare flowering plant whose flowers only bloom at night.__
-- Fluff Tree
-_Large tree with fuzzy logs whose leaves can be used in medicine/food crafting and only spawns in strange soil._
-- Cave Lemon
-_Large bush which only grows in lush caves with faintly glowing fruit._
+1. Cave Lemon (Grows on moss)
+2. Honeysuckle
+3. Meatbloom
+4. Woodshroom (Tall Mushroom that can be used like planks)
+5. Lunar Lantern (Rare jungle plant that gives some potion effect)
+
 **Mobs and related things**
 - Antlion
 _Hostile desert mob which hides in the sand and waits for prey._
