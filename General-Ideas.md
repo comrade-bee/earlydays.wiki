@@ -11,11 +11,6 @@ _Large, rare flowering plant whose flowers only bloom at night.__
 _Large tree with fuzzy logs whose leaves can be used in medicine/food crafting and only spawns in strange soil._
 - Sun Citrus
 _Large bush which only grows in strange soil with faintly glowing fruit._
-- Dry grass
-__Less saturated grass that spawns frequently in dryer biomes__
-- Flowering Cactus
-__Like a vanilla cactus, but with flowers.__
-
 **Mobs and related things**
 - Antlion
 _Hostile desert mob which hides in the sand and waits for prey._
@@ -39,17 +34,6 @@ _Spawns at night and can be "tamed" by bringing to a mothtrap. It pollinates flo
 _Large mounds spawn in dark forests and mushroom islands. Can be used for farming somehow and involves the butterfly net._
 - Spore Beast
 _Fleshy thing that spawns infectious clouds when approached._
-
-**Diseases (CAN BE DISABLED)** 
-- Infection 
-_Random chance after injury; Random chance to develop into a more severe form if not treated._
-- Spore Infection
-_Caused by spore producers; Similar to standard infections_
-- Bed Aches
-_Caused by poor quality bedding; Gives slowness and mining fatigue for a short period_
-
-
-**Medicine**
 
 **Misc**
 - Wheel Loom
