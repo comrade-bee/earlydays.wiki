@@ -9,8 +9,8 @@ _Rare spawn in mushroom islands that drops honeyshroom slices.__
 _Large, rare flowering plant whose flowers only bloom at night.__
 - Fluff Tree
 _Large tree with fuzzy logs whose leaves can be used in medicine/food crafting and only spawns in strange soil._
-- Sun Citrus
-_Large bush which only grows in strange soil with faintly glowing fruit._
+- Cave Lemon
+_Large bush which only grows in lush caves with faintly glowing fruit._
 **Mobs and related things**
 - Antlion
 _Hostile desert mob which hides in the sand and waits for prey._
