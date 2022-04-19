@@ -5,3 +5,4 @@
 4. Make plants with a more clear usage.
 5. Change the plant matter texture.
 6. Do SOMETHING with iron to stretch out the time before it is obtainable.
+7. Remove unused JSONs, lang, etc.
