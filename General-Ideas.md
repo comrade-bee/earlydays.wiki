@@ -30,4 +30,4 @@
 3. Textile related things require the wheel loom.
 4. Somehow limit early metal processing.
 5. Stone crafting requires the stonecutter.
-6. Campfires must be lit, go out after a random amount of time, and have a random chance to break after going out.
+6. Torches, Campfires, Jack O' Lanterns, etc. go out after a random amount of time.
