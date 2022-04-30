@@ -4,6 +4,7 @@
 3. Meatbloom
 4. Woodshroom (Tall Mushroom that can be used like planks)
 5. Lunar Lantern (Rare jungle plant that gives some potion effect)
+6. Cave crumble patches (edible fungus found in dripstone caves)
 
 **Mobs and related things**
 1. Antlion (Large hostile mob that buries itself in sand)
