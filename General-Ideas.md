@@ -21,8 +21,7 @@
 2. Woodcutter (Like stonecutter, but for wood related items)
 3. Firebow
 4. Fishtrap
-5. Wooden Bucket (Can't hold lava or mobs)
-6. Drying Rack
+5. Drying Rack
 
 **Changes**
 1. Fishing requires baiting the rod.
