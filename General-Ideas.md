@@ -23,6 +23,9 @@
 3. Firebow
 4. Fishtrap
 5. Drying Rack
+6. Bloomery (Requires a bellow to craft and smelts copper/gold)
+7. Advanced Bloomery (Requires an advanced bellow to craft and smelts iron)
+8. Mechanical Dryer (Faster than a drying rack and requires redstone)
 
 **Changes**
 1. Fishing requires baiting the rod.
