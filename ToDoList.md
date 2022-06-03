@@ -1,5 +1,5 @@
 **ALPHA 0.2.0***
-1. Make plants with a more clear usage.
+1. Create plants with a more clear usage.
 2. Create the bloomery and advanced bloomery. (1/6)
 3. Create the drying rack. (1/2)
 4. Change the campfire to be unlit when placed and have a set time before extinguishing.
