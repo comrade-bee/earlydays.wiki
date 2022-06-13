@@ -1,10 +1,10 @@
-**ALPHA 0.2.0***
-1. Create plants with a more clear usage.
-2. Create the bloomery and advanced bloomery. (1/6)
-3. Create the drying rack. (1/2)
-4. Change the campfire to be unlit when placed and have a set time before extinguishing.
-5. Create bellows and advanced bellows.
-6. Remove the ingot furnace recipes.
-7. Create the firebow. (2/3)
-8. Finish the remodeling/retexturing for the flower bundles. (FINISHED)
-9. Create the fishtrap.
+**BETA 0.2.0***
+1. Remake the bamboo textures
+2. Make the bloomery, advanced bloomery, and nether bloomery
+3. Make the fish trap
+4. Make the drying rack
+5. Make the wicker basket
+6. Make corresponding JSON files for all of these new blocks
+7. Fix the tag related files
+8. Change recipes to fit with new 1.19 features
+9. Make dried items
