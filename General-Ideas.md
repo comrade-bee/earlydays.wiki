@@ -19,7 +19,7 @@
 3. Mechanical Dryer (Faster than a drying rack and requires redstone)
 4. BOMBS made from various plants
 5. Food decay?
-6.
+6. Some way of obtaining bone meal from bats
 
 **Changes**
 1. Fishing requires baiting the rod.
