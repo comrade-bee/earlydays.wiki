@@ -6,4 +6,4 @@
 5. Make the wicker basket (FINISHED)
 6. Make corresponding JSON files for all of these new blocks (3/6)
 7. Fix the tag related files
-8. Change recipes to fit with new 1.19 features
+8. Remove the ingot furnace recipes via the recipe remover
