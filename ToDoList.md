@@ -5,5 +5,5 @@
 4. Make the drying rack
 5. Make the wicker basket (FINISHED)
 6. Make corresponding JSON files for all of these new blocks (3/6)
-7. Fix the tag related files
+7. Fix the tag related files (FINISHED)
 8. Remove the ingot furnace recipes via the recipe remover
